@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>🎉 Birthday Wish for Nusrat 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans Bengali", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb, #a18cd1);
+      background-size: 300% 300%;
+      animation: gradientBG 10s ease infinite;
+      text-align: center;
+      color: white;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .page {
+      display: none;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    .active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.6;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 24px;
+      font-size: 1rem;
+      font-weight: bold;
+      background: #ff4b5c;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      background: #ff2e63;
+    }
+
+    a.start-link {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #fff;
+      background: #ff4b5c;
+      padding: 15px 25px;
+      border-radius: 40px;
+      text-decoration: none;
+      transition: transform 0.2s;
+    }
+
+    a.start-link:hover {
+      transform: scale(1.1);
+      background: #ff2e63;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Start Page -->
+  <div id="page0" class="page active">
+    <a href="#" class="start-link" onclick="showPage(1)">Click to see the Surprise 🎁</a>
+  </div>
+
+  <!-- Page 1 -->
+  <div id="page1" class="page">
+    <h1>🎉✨ শুভ জন্মদিন Nusrat! ✨🎂💖</h1>
+    <button onclick="showPage(2)">Next ➡️</button>
+  </div>
+
+  <!-- Page 2 -->
+  <div id="page2" class="page">
+    <h1>🌹 তোমার জীবনের প্রতিটি দিন হোক <br> আনন্দে ভরা, সুস্থতায় ভরা আর সফলতায় আলোকিত 🌟</h1>
+    <button onclick="showPage(3)">Next ➡️</button>
+  </div>
+
+  <!-- Page 3 -->
+  <div id="page3" class="page">
+    <h1>😊 সবসময় হাসিখুশি থেকো,<br> 🌈 তোমার স্বপ্নগুলো একে একে পূর্ণ হোক,<br> আর জীবনের পথে আসুক শুধু সুন্দর মুহূর্ত। 💫</h1>
+    <button onclick="showPage(4)">Next ➡️</button>
+  </div>
+
+  <!-- Page 4 (Last Page) -->
+  <div id="page4" class="page">
+    <h1>💌 অতীত যেমনই হোক না কেন,<br> আমি সবসময় তোমার ভালো থাকার প্রার্থনা করি 🙏<br> দূরে থেকেও রইলো আমার মঙ্গলকামনা 🤍</h1>
+  </div>
+
+  <script>
+    function showPage(pageNumber) {
+      const pages = document.querySelectorAll('.page');
+      pages.forEach(p => p.classList.remove('active'));
+      document.getElementById('page' + pageNumber).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
